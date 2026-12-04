@@ -11,11 +11,13 @@ I'm a student at Columbia University's School of International and Public Affair
 ::::{grid} 1 1 2 2
 :gutter: 3
 
-:::{card} Who pays more for health insurance?
+:::{card} How are insurance charges distributed?
 :link: Project_one_insurance.ipynb
 :header: Project 1 · Insurance Charges
 
+![Text-based histogram showing the distribution of insurance charges](images/insurance-preview.png)
 
+I analyze 1,338 insurance records, calculating the mean, median, and mode of charges two ways: with pandas and by hand using only Python's standard library. I then build a text-based visualization of the distribution.
 :::
 
 :::{card} Visualizing data in Python
