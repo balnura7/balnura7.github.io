@@ -4,7 +4,7 @@
 
 I'm a student at Columbia University's School of International and Public Affairs (SIPA), where I study data science for policy. I use Python to turn messy datasets into clear, evidence-based answers to policy questions. Below are projects from my coursework.
 
-[![Columbia University's campus on a clear day](images/campus.jpg)](https://sipa.columbia.edu)
+[![Aerial view of Columbia University's Morningside campus](https://www.sipa.columbia.edu/sites/default/files/migrated/morningside-campus-aerial.jpg)](https://sipa.columbia.edu)
 
 ## Explore my work
 
@@ -15,16 +15,12 @@ I'm a student at Columbia University's School of International and Public Affair
 :link: Project_one_insurance.ipynb
 :header: Project 1 · Insurance Charges
 
-![Chart comparing insurance charges across groups](images/insurance-preview.png)
 
-An interactive look at how insurance charges differ by factors such as age, smoking status, BMI, and region, and which differences are largest.
 :::
 
 :::{card} Visualizing data in Python
 :link: lecture_16_example.ipynb
 :header: Lecture 16 · Data Visualization
-
-![Visualization built in Lecture 16](images/lecture-16-preview.png)
 
 A walkthrough of the code and visualization from class, showing how a dataset becomes a chart.
 :::
@@ -33,10 +29,9 @@ A walkthrough of the code and visualization from class, showing how a dataset be
 
 ## Skills and tools
 
-Python · pandas · data visualization · Jupyter · MyST Markdown
+Python · pandas · data visualization · Jupyter · MyST Markdown · Tableau · R Studio
 
 ## Get in touch
 
-- Email: [your.email@columbia.edu](mailto:your.email@columbia.edu)
-- GitHub: [github.com/your-username](https://github.com/your-username)
-- LinkedIn: [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
+- Email: by2444@columbia.edu
+- GitHub: https://github.com/balnura7
