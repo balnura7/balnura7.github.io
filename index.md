@@ -15,9 +15,14 @@ I'm a student at Columbia University's School of International and Public Affair
 :link: Project_one_insurance.ipynb
 :header: Project 1 · Insurance Charges
 
-![Text-based histogram showing the distribution of insurance charges](images/insurance-preview.png)
-
 I analyze 1,338 insurance records, calculating the mean, median, and mode of charges two ways: with pandas and by hand using only Python's standard library. I then build a text-based visualization of the distribution.
+:::
+
+:::{card} Does a richer country mean a longer life?
+:link: Project2.ipynb
+:header: Project 2 · GDP and Life Expectancy
+
+Using World Bank data from 2022, I clean and combine two datasets, then use a scatter plot and a correlation to test whether countries with a higher GDP per capita tend to live longer.
 :::
 
 :::{card} Visualizing data in Python
@@ -28,7 +33,6 @@ A walkthrough of the code and visualization from class, showing how a dataset be
 :::
 
 ::::
-
 ## Skills and tools
 
 Python · pandas · data visualization · Jupyter · MyST Markdown · Tableau · R Studio
