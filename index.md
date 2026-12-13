@@ -33,6 +33,11 @@ A walkthrough of the code and visualization from class, showing how a dataset be
 :::
 
 ::::
+:::{card} Does bad weather keep casual riders off their bikes more than members?
+:link: Project_3_Final.ipynb
+:header: Project 3 · Bike Sharing and Weather
+I analyze 17,379 hours of Capital Bikeshare rentals from Washington D.C., first checking the hourly data against the daily file with a merge. I then reshape and group the data to compare casual and registered riders by time of day, weather, and temperature. Casual riders keep about 38–41% of their usual riding in rain or snow, against about 54–56% for members.
+:::
 ## Skills and tools
 
 Python · pandas · data visualization · Jupyter · MyST Markdown · Tableau · R Studio
