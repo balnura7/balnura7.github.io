@@ -13,6 +13,7 @@ project:
     - file: index.md
     - file: Project_one_insurance.ipynb
     - file: Project2.ipynb
+    - file: Project_3_Final.ipynb
     - file: lecture_16_example.ipynb
 
 site:
